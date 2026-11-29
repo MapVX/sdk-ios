@@ -4,6 +4,17 @@ Versions of the MVXSDKMaps binary published in this repository. Each version is 
 [GitHub Release](https://github.com/MapVX/sdk-ios/releases) with
 `MVXSDKMaps.xcframework.zip` attached.
 
+## [1.4.0]
+
+- A marker's icon anchor and box, as on the MapVX web SDK: `setIconAnchor` puts a point of
+  the icon on the coordinate (the centre, by default, or an edge's middle or a corner) and
+  `setIconBox` says which part of the image is the marker. The name sits beside that box,
+  and only the box blocks other names, so a pin drawn with room for its shadow or a count
+  bubble keeps its name beside its badge. A marker that sets neither looks as in 1.3.0.
+- A marker's whole name takes taps (a tap past its first few points selected nothing), and a
+  marker is laid out left to right in a right-to-left app, its name still in the app's
+  direction.
+
 ## [1.3.0]
 
 - Marker names give way, as on the MapVX web SDK: a marker's icon always shows, and its
