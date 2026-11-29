@@ -4,6 +4,11 @@ Versions of the MVXSDKMaps binary published in this repository. Each version is 
 [GitHub Release](https://github.com/MapVX/sdk-ios/releases) with
 `MVXSDKMaps.xcframework.zip` attached.
 
+## [1.4.1]
+
+- A marker turned with the map (the route's animated marker) or shrunk on a pitched map takes
+  taps where it is drawn, not in the blank space beside it.
+
 ## [1.4.0]
 
 - A marker's icon anchor and box, as on the MapVX web SDK: `setIconAnchor` puts a point of
