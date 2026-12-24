@@ -4,6 +4,16 @@ Versions of the MVXSDKMaps binary published in this repository. Each version is 
 [GitHub Release](https://github.com/MapVX/sdk-ios/releases) with
 `MVXSDKMaps.xcframework.zip` attached.
 
+## [1.5.0]
+
+- **Check your `setCamera(config:)` calls when you update.** `zoom` is now the zoom level it was
+  documented as (typically 10-20), as on Android and the web. It was used as an altitude in
+  metres, so an app that passed metres to work around it must pass a zoom level.
+- **`animationDuration` is now used, in milliseconds**, as on Android and the web. It was
+  documented in seconds and ignored, so an app that passed `1.0` must pass `1000`. It is now
+  optional: left out, or zero or less, the change takes 300 ms, as before.
+- A marker without a floor calls the loading callback set with `setCallback`.
+
 ## [1.4.1]
 
 - A marker turned with the map (the route's animated marker) or shrunk on a pitched map takes
