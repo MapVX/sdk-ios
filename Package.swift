@@ -51,8 +51,8 @@ let package = Package(
         // 1) The closed-source binary. A binary target takes no `dependencies:`.
         .binaryTarget(
             name: "MVXSDKMapsBinary",
-            url: "https://github.com/MapVX/sdk-ios/releases/download/1.5.0/MVXSDKMaps.xcframework.zip",
-            checksum: "dfc873f65fb0285bdceb5d17cf507ae160c3808fd7b614e38ecfc94074e2f2e1"
+            url: "https://github.com/MapVX/sdk-ios/releases/download/1.6.0/MVXSDKMaps.xcframework.zip",
+            checksum: "11e363d8d50f572e238aef7dc2c42ce4c4059604a5e3b936b207c97692fac665"
         ),
         // To try a local build instead, put MVXSDKMaps.xcframework (or its zip)
         // next to this file and replace the target above with:

@@ -4,6 +4,22 @@ Versions of the MVXSDKMaps binary published in this repository. Each version is 
 [GitHub Release](https://github.com/MapVX/sdk-ios/releases) with
 `MVXSDKMaps.xcframework.zip` attached.
 
+## [1.6.0]
+
+- **The SDK calls `api.mapvx.app`** instead of `api.mapvx.com` and `public-api.mapvx.com`. An app
+  or network that allows hosts by name must allow it, and must keep allowing `api.mapvx.com` for
+  beacon positioning. The first open after the update needs a connection: answers kept offline by
+  an earlier version are not reused.
+- Offers and events of a place, as on the MapVX web SDK: `getOffers`, `getEvents` and
+  `getEventOccurrences`.
+- The 3D scene published for a map, experimental: `getScene3DConfig` reads it and `setScene3D`
+  gives it to a map. 3D models are drawn with their textures.
+- `getNearbyPlaces` returns the key's places, nearest first; it always failed. `getPublicPlace`
+  returns the place's floor.
+- `PlaceDetailResponse` keeps `source`, `hasMessagePoints`, `accessibleRoutes`, `indoorOutdoor`,
+  `showIndoorMaps` and `popup` when it is encoded.
+- A map reused for another place replaces its 3D scene; it used to keep the first one.
+
 ## [1.5.0]
 
 - **Check your `setCamera(config:)` calls when you update.** `zoom` is now the zoom level it was
