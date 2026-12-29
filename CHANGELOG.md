@@ -4,6 +4,14 @@ Versions of the MVXSDKMaps binary published in this repository. Each version is 
 [GitHub Release](https://github.com/MapVX/sdk-ios/releases) with
 `MVXSDKMaps.xcframework.zip` attached.
 
+## [1.6.1]
+
+- With an active route (`setCurrentShowingRoute`), the user's dot follows it. Only the locations
+  handed to the app were moved onto the route; the map drew its dot from the raw ones.
+- GPS locations follow indoor routes too. GPS has no floor, so the indoor steps were skipped: a
+  location with no floor now moves onto the route's steps on the floor in view when it is within
+  the fix's own accuracy (5 m at least, 25 m at most). Its floor stays unknown.
+
 ## [1.6.0]
 
 - **The SDK calls `api.mapvx.app`** instead of `api.mapvx.com` and `public-api.mapvx.com`. An app
